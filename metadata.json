@@ -1,0 +1,6 @@
+{
+  "name": "STAN // 1974 Orbital Drift",
+  "description": "Single-file first-person 1970s spaceship drifting simulator with procedural PBR cockpit, dynamic instruments, starfield, and WebAudio ambient soundscape.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
